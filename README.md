@@ -368,6 +368,8 @@ Please follow the standard Git workflow:
 ## License
 ## Credits and License
 
-The application and Terraform code are from [piyushsachdeva/Terraform-Full-Course-Azure](https://github.com/piyushsachdeva/Terraform-Full-Course-Azure) (lessons/day27), where the project README states it is MIT licensed.
+## Credits
 
-I used it to learn: running it with Docker Compose, pushing images to Docker Hub and deployed to Azure with Terraform.
+The application and Terraform code are by Piyush Sachdeva, from [Terraform-Full-Course-Azure](https://github.com/piyushsachdeva/Terraform-Full-Course-Azure) (lessons/day27). The original README states it is MIT licensed, though the repository had no LICENSE file at that link.
+
+I'm using this project to learn Docker, Terraform and Azure.
