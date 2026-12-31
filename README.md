@@ -366,7 +366,8 @@ Please follow the standard Git workflow:
 4. Submit a pull request
 
 ## License
+## Credits and License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+The application and Terraform code are from [piyushsachdeva/Terraform-Full-Course-Azure](https://github.com/piyushsachdeva/Terraform-Full-Course-Azure) (lessons/day27), where the project README states it is MIT licensed.
 
-Based on piyushsachdeva/Terraform-Full-Course-Azure (lessons/day27).
+I used it to learn: running it with Docker Compose, pushing images to Docker Hub and deployed to Azure with Terraform.
